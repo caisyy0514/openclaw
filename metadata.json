@@ -1,0 +1,5 @@
+{
+  "name": "OpenClaw Cloud Simulator",
+  "description": "A cloud-based simulation of OpenClaw, an AI agent gateway. This app runs the OpenClaw gateway and proxies its console to you.",
+  "requestFramePermissions": []
+}
